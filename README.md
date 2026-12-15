@@ -23,6 +23,10 @@ Estou em busca de uma oportunidade de estágio em Back-End Java, na qual possa d
 ## 📈 Histórico de Contribuições
 
 [![GitHub Contributions](https://gitshine.com/card/Jpedro-Dev-tech?theme=dark)](https://gitshine.com/stats/Jpedro-Dev-tech)
+
+---
+[![Jpedro-Dev-tech's contribution city](https://gitshine.com/card/Jpedro-Dev-tech?layout=city&theme=dark)](https://gitshine.com/stats/Jpedro-Dev-tech)
+
 ## 🌐 Onde me encontrar
 
 <p align="left">
@@ -119,6 +123,3 @@ Projeto de sistema web voltado ao gerenciamento de treinos, avaliações antropo
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Jpedro-Dev-tech&theme=tokyonight" width="467" height="195" />
 </p>
-
-
----
